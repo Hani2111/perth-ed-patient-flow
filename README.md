@@ -119,7 +119,8 @@ perth-ed-patient-flow-ba/
 - Government of Western Australia. *Artificial Intelligence Policy and Assurance Framework.* https://www.wa.gov.au/government/publications/wa-government-artificial-intelligence-policy-and-assurance-framework
 - Digital Transformation Agency. *Digital Service Standard (v2.0).* https://www.digital.gov.au/policy/digital-service-standard
 
-## 14. Use of AI tools
+## 14. Use of tools
+Microsoft Visio has been used to create and modify every changes in the each model.
 
 AI writing tools (ChatGPT and Microsoft Copilot) were used to refine the wording of the original executive report. The analysis, models and recommendations are the author's own. *(Confirm this wording matches your institution's academic-integrity declaration.)*
 
